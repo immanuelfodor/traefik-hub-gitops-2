@@ -12,6 +12,6 @@ spec:
   service:
     openApiSpec:
       path: /openapi.yaml
-    name: employee-app
+    name: employee-ap
     port:
       number: 3000
